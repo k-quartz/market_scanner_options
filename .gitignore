@@ -35,7 +35,6 @@ MANIFEST
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
-.env
 .envrc
 .venv
 .venv312
@@ -44,3 +43,5 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+config.bat
+node_modules
